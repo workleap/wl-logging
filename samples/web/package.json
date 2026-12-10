@@ -17,12 +17,12 @@
         "react-dom": "19.3.1"
     },
     "devDependencies": {
-        "@rsbuild/core": "2.3.4",
-        "@rspack/core": "2.3.4",
-        "@types/react": "19.3.0",
+        "@rsbuild/core": "2.3.7",
+        "@rspack/core": "2.3.5",
+        "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
         "@workleap/browserslist-config": "3.1.0",
-        "@workleap/rsbuild-configs": "5.1.4",
+        "@workleap/rsbuild-configs": "5.1.5",
         "@workleap/typescript-configs": "5.2.1",
         "browserslist": "4.29.6"
     }
