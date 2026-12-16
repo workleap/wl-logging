@@ -29,7 +29,7 @@ To be understand the relationships between the commands, have a look at this rep
 
 ## Project overview
 
-This project is split into two major sections, [packages/](./packages) and [samples/](./samples).
+This project is split into three major sections, [packages/](./packages), [samples/](./samples) and [tooling/](./tooling).
 
 ### Packages
 
@@ -42,6 +42,12 @@ Under [samples/](samples/) are applications to test the loggers functionalities 
 You'll find four samples:
 
 - `web`: A sample application for testing web loggers.
+
+### Tooling
+
+Under [tooling/](tooling/) are the private configuration packages shared by the packages and the samples. They are never published.
+
+- `typescript-config`: The TypeScript configuration that every `tsconfig.json` file extends.
 
 ## Installation
 
@@ -308,7 +314,7 @@ The CI on the `renovate/*` branch only exercises the actions `ci.yml` uses (chec
 
 We use [GitHub Actions](https://docs.github.com/en/actions) for this repository.
 
-You can find the configuration is in the `.github/workflows` folder and the build results are available [here](https://github.com/workleap/wl-web-configs/actions).
+You can find the configuration is in the `.github/workflows` folder and the build results are available [here](https://github.com/workleap/wl-logging/actions).
 
 The main builds are described below; see [Workflows](#workflows) for the full list.
 

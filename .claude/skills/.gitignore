@@ -1,7 +1,3 @@
 # pnpm
 /agent-browser
-/workleap-browserslist-config
-/workleap-rsbuild-configs
-/workleap-rslib-configs
-/workleap-typescript-configs
 # pnpm end
