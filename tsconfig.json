@@ -1,8 +1,8 @@
 {
-    "extends": "@workleap/typescript-configs/monorepo-workspace.json",
+    "extends": "@tooling/typescript-config/base.json",
     "compilerOptions": {
         "incremental": true,
         "tsBuildInfoFile": "node_modules/.cache/tsbuildinfo.json"
     },
-    "exclude": ["packages", "samples", "node_modules"]
+    "exclude": ["packages", "samples", "tooling", "node_modules"]
 }
